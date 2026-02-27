@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Build folders
+dist/
+tmp/
+build/
+
+# iOS
+*.xcworkspace
+!**/*.xcworkspace/contents.xcworkspacedata
+xcuserdata/
+DerivedData/
+build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+!default.pbxuser
+!default.mode1v3
+!default.mode2v3
+!default.perspectivev3
+Pods/
+Podfile.lock
+
+# Android
+.gradle
+local.properties
+*.iml
+*.apk
+*.aar
+*.jks
+*.keystore
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor/OS folders
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+./gradle/
